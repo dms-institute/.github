@@ -4,23 +4,23 @@ A small independent research institute working on Dynamical Motif Systems Theory
 
 ## Repositories
 
-- **[world-model](https://github.com/dmsinstitute/world-model)** — WMFS (World Model Format Specification), FEL (Formal English Language), Lean 4 proof backend, GWM, and `OpenScience_WM`.
-- **[dmst-wm](https://github.com/dmsinstitute/dmst-wm)** — Math and physics world models (`DMST_WM`, `Physics_WM`), the RCD specification, and simulation scripts.
-- **[physide](https://github.com/dmsinstitute/physide)** — Self-hostable PhysIDE website, Hardware Repository catalog, Drones configurator, and open Small Drone hardware.
-- **[franklin](https://github.com/dmsinstitute/franklin)** — Deterministic, agent-native physical engineering platform (PhysIDE), Model Discovery Engine, and relational motif learner.
-- **[dmsinstitute.org](https://github.com/dmsinstitute/dmsinstitute.org)** — Institute website, FEL Precision Dictionary, and in-browser Model Discovery demo.
-- **[planner](https://github.com/dmsinstitute/planner)** — A local-first workspace for projects, tasks, calendar, and notes.
-- **[dms-institute-ai](https://github.com/dmsinstitute/dms-institute-ai)** — DeepSeek Harness plugin and profile overlay for FEL, FEEL, Franklin MCP, and Planner.
-- **[ai-coder](https://github.com/dmsinstitute/ai-coder)** — Run Claude Code and Codex on your own machine and use them from a browser. Based on T3 Code.
+- **[world-model](https://github.com/dms-institute/world-model)** — WMFS (World Model Format Specification), FEL (Formal English Language), Lean 4 proof backend, GWM, and `OpenScience_WM`.
+- **[dmst-wm](https://github.com/dms-institute/dmst-wm)** — Math and physics world models (`DMST_WM`, `Physics_WM`), the RCD specification, and simulation scripts.
+- **[physide](https://github.com/dms-institute/physide)** — Self-hostable PhysIDE website, Hardware Repository catalog, Drones configurator, and open Small Drone hardware.
+- **[franklin](https://github.com/dms-institute/franklin)** — Deterministic, agent-native physical engineering platform (PhysIDE), Model Discovery Engine, and relational motif learner.
+- **[dmsinstitute.org](https://github.com/dms-institute/dmsinstitute.org)** — Institute website, FEL Precision Dictionary, and in-browser Model Discovery demo.
+- **[planner](https://github.com/dms-institute/planner)** — A local-first workspace for projects, tasks, calendar, and notes.
+- **[dms-institute-ai](https://github.com/dms-institute/dms-institute-ai)** — DeepSeek Harness plugin and profile overlay for FEL, FEEL, Franklin MCP, and Planner.
+- **[ai-coder](https://github.com/dms-institute/ai-coder)** — Run Claude Code and Codex on your own machine and use them from a browser. Based on T3 Code.
 
 ## FEL and world models
 
-Start with the [FEL and WMFS reference implementation](https://github.com/dmsinstitute/world-model).
+Start with the [FEL and WMFS reference implementation](https://github.com/dms-institute/world-model).
 It includes the FEL and WMFS command-line tools, the world-model specification,
 a Lean proof backend, and runnable examples.
 [Community Science](https://dmsinstitute.org/science/) uses these tools to turn
 OpenScience WM records into a searchable Problem Desk. The
-[DMST and physics models](https://github.com/dmsinstitute/dmst-wm) use the same
+[DMST and physics models](https://github.com/dms-institute/dmst-wm) use the same
 format. Try the [FEL Precision Dictionary](https://dmsinstitute.org/fel/) in
 the browser.
 
