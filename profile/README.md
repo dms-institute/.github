@@ -10,8 +10,8 @@ A small independent research institute working on Dynamical Motif Systems Theory
 - **[tame-wm](https://github.com/dms-institute/tame-wm)**: a differential-geometric formalization of Michael Levin's TAME framework in WMFS, with goal-dynamics proofs and four preregistered tests on Levin-lab data.
 
 ### DMSI AI
-- **[geometric-cognition](https://github.com/dms-institute/geometric-cognition)** *(new)*: a theory of cognition as flow through a problem space with its own geometry, and an AI that implements it. No LLM is involved: a Poincaré-disk, flow-field solver for ARC-AGI-2 that runs on CPU.
-- **[inference-engine](https://github.com/dms-institute/inference-engine)** *(new)*: a fast local inference engine for DMSI's AIs and open models. Model data streams through four tiers (HDD → SSD → RAM → VRAM), so models larger than a machine's VRAM can run on ordinary hardware.
+- **[geometric-cognition](https://github.com/dms-institute/geometric-cognition)**: a theory of cognition as flow through a problem space with its own geometry, and an AI that implements it. No LLM is involved: a Poincaré-disk, flow-field solver for ARC-AGI-2 that runs on CPU.
+- **[inference-engine](https://github.com/dms-institute/inference-engine)**: a fast local inference engine for DMSI's AIs and open models. Model data streams through four tiers (HDD → SSD → RAM → VRAM), so models larger than a machine's VRAM can run on ordinary hardware.
 - **[dms-institute-ai](https://github.com/dms-institute/dms-institute-ai)**: DeepSeek Harness plugin and profile overlay for FEL, FEEL, Franklin MCP, and Planner.
 - **[ai-coder](https://github.com/dms-institute/ai-coder)**: run Claude Code and Codex on your own machine and use them from a browser. Based on T3 Code.
 
