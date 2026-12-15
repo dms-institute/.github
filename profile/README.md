@@ -20,6 +20,7 @@ A small independent research institute working on Dynamical Motif Systems Theory
 - **[physide](https://github.com/dms-institute/physide)**: self-hostable PhysIDE website, Hardware Repository catalog, Drones configurator, and open Small Drone hardware.
 
 ### Sites and tools
+- **[DMSI OS](https://github.com/dms-institute/dmsi-os)**: an Omarchy-based developer preview for USB bootstrapping and node provisioning. [v0.1 release](https://git.dmsinstitute.org/DMSI/dmsi-os/releases/tag/v0.1).
 - **[dmsinstitute.org](https://github.com/dms-institute/dmsinstitute.org)**: institute website, Community Science, FEL Precision Dictionary, and in-browser Model Discovery demo.
 - **[planner](https://github.com/dms-institute/planner)**: a local-first workspace for projects, tasks, calendar, and notes.
 
