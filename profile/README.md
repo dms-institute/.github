@@ -2,6 +2,18 @@
 
 A small independent research institute working on Dynamical Motif Systems Theory (DMST), geometric cognition, formal world models, and deterministic physical engineering tools. All public work here is open and machine-checked where applicable.
 
+## Start here
+
+New to DMSI? Welcome. Pick a repository by interest, then open its `START_HERE.md` for setup, good first tasks and how to send a pull request.
+
+- **Hardware, CAD and robotics:** [franklin](https://git.dmsinstitute.org/DMSI/franklin) (engineering platform and verifiers), [physide](https://git.dmsinstitute.org/DMSI/physide) (website, Drones configurator, open Small Drone hardware).
+- **AI systems:** [inference-engine](https://git.dmsinstitute.org/DMSI/inference-engine) (fast local inference), [geometric-cognition](https://git.dmsinstitute.org/DMSI/geometric-cognition) (non-LLM ARC-AGI-2 solver), [ai-coder](https://git.dmsinstitute.org/DMSI/ai-coder) (coding agents in the browser), [dms-institute-ai](https://git.dmsinstitute.org/DMSI/dms-institute-ai) (DeepSeek Harness overlay).
+- **Theory and world models:** [world-model](https://git.dmsinstitute.org/DMSI/world-model) (WMFS, FEL, Lean backend), [dmst-wm](https://git.dmsinstitute.org/DMSI/dmst-wm) (DMST, RCD and physics), [tame-wm](https://git.dmsinstitute.org/DMSI/tame-wm) (TAME formalization), [geometric-cognition](https://git.dmsinstitute.org/DMSI/geometric-cognition) (theory of cognition).
+- **Open problems, no setup needed:** [open-research](https://git.dmsinstitute.org/DMSI/open-research) (small checkable research tasks).
+- **Web and tools:** [dmsinstitute.org](https://git.dmsinstitute.org/DMSI/dmsinstitute.org) (institute site), [planner](https://git.dmsinstitute.org/DMSI/planner) (projects, tasks, calendar), [dmsi-os](https://git.dmsinstitute.org/DMSI/dmsi-os) (USB bootstrapping on Omarchy).
+
+Questions: ask David (DMSI) in an issue on [DMSI Git](https://git.dmsinstitute.org/DMSI).
+
 ## Repositories
 
 ### Theory and world models
