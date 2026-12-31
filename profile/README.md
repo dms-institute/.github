@@ -16,6 +16,7 @@ DMSI is an independent, open-source research institute. Our long-term goals incl
 | [Emergent spacetime and gravity](https://dmsinstitute.org/research/emergent-spacetime/) | Can a discrete causal structure recover gravitational physics? | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/emergent-spacetime/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/emergent-spacetime/) |
 | [Dynamical Motif Systems Theory](https://git.dmsinstitute.org/DMSI/dmst-wm) | Investigate stable patterns of relations through models and proofs. | [Explore](https://git.dmsinstitute.org/DMSI/dmst-wm) |
 | [Artificial intelligence](https://github.com/dms-institute/geometric-cognition) | Test geometric approaches to reasoning on puzzles. | [Explore](https://github.com/dms-institute/geometric-cognition) |
+| [AI safety](https://github.com/dms-institute/ai-safety) | What keeps an AI safe as it gets more capable? | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/ai-safety/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/ai-safety/) |
 | [Optical swarm](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm) | Check the physical limits of networks of miniature optical sensors. | [Tasks](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm/) · [Results](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/results/optical-swarm/) |
 | [Self-assembling humanoid](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid) | Test mechanical and cost assumptions for a robot under $1,000. | [Tasks](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid/) · [Results](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/results/humanoid/) |
 <!-- programs:end -->
@@ -55,6 +56,7 @@ The shared idea is Dynamical Motif Systems Theory (DMST): things and laws are st
 | [geometric-cognition](https://github.com/dms-institute/geometric-cognition) | A theory of thinking as movement through a space of problems, and the puzzle-solving AI built from it. |
 | [cffm](https://github.com/dms-institute/cffm) | Experiments in reasoning with waves over a network of concepts, instead of predicting the next word. The latest version solved 52 of 80 test puzzles; standard shortest-path search solved 50. Earlier versions lost to simpler methods, and those results are published too. |
 | [inference-engine](https://github.com/dms-institute/inference-engine) | Runs large AI models on ordinary computers by streaming them from disk as needed. When a model already fits in memory, llama.cpp is still faster. |
+| [ai-safety](https://github.com/dms-institute/ai-safety) | What keeps an AI safe as it gets more capable, and what it should protect. Includes proofs, experiments, and a record of which of our own ideas failed. |
 | [computer-architectures](https://git.dmsinstitute.org/DMSI/computer-architectures) | Early designs for new kinds of computers, including one that computes with water, and a plan for measuring the energy and time they need to solve problems. |
 
 ### Designing machines
@@ -80,7 +82,7 @@ The shared idea is Dynamical Motif Systems Theory (DMST): things and laws are st
 
 ## Help out
 
-**[open-research](https://github.com/dms-institute/open-research)** splits DMSI's open problems into small tasks with a clear check for each, including aging, gravity, consciousness, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
+**[open-research](https://github.com/dms-institute/open-research)** splits DMSI's open problems into small tasks with a clear check for each, including aging, AI safety, gravity, consciousness, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
 
 ```
 Read https://raw.githubusercontent.com/dms-institute/open-research/main/agent.txt and follow it.
