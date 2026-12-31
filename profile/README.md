@@ -1,6 +1,24 @@
 # Dynamical Motif Systems Institute (DMSI)
 
-DMSI is a small, independent, open-source research institute. The long-term goal is **mind uploading**: gradually moving a person's mind from their brain onto other hardware. That needs a theory of what minds are, AI that can help with the science, and machines to do the physical work, so DMSI works on all three.
+DMSI is an independent, open-source research institute. Our long-term goals include curing aging and understanding what it would take to transfer a mind to another substrate. We study how physical systems store information, use it to reason and repair themselves, and preserve it through change.
+
+## Research programs
+
+<!-- programs:start -->
+| Program | Research question or goal | Contribute |
+| --- | --- | --- |
+| [Aging and biological pattern decoding](https://dmsinstitute.org/research/aging/) | Can tissues retain information about a healthy shape but lose the ability to rebuild it? | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/aging/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/aging/) |
+| [Consciousness](https://dmsinstitute.org/research/consciousness/) | Compare theories against a common set of reported experiences. | [Explore](https://dmsinstitute.org/research/consciousness/) |
+| [Neural correlates of consciousness](https://dmsinstitute.org/research/ncc/) | Test which changes in neural activity predict changes in experience. | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/ncc/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/ncc/) |
+| [Qualia](https://dmsinstitute.org/research/ncc/qualia/) | Study synesthesia, dreams and meditation. | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/ncc/qualia/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/ncc/) |
+| [Mind uploading](https://dmsinstitute.org/research/mind-uploading/) | What would a gradual change of substrate have to preserve? | [Explore](https://dmsinstitute.org/research/mind-uploading/) |
+| [Mathematics](https://dmsinstitute.org/research/math/) | Study effective dynamics and tackle open proof goals. | [Explore](https://dmsinstitute.org/research/math/) |
+| [Emergent spacetime and gravity](https://dmsinstitute.org/research/emergent-spacetime/) | Can a discrete causal structure recover gravitational physics? | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/emergent-spacetime/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/emergent-spacetime/) |
+| [Dynamical Motif Systems Theory](https://git.dmsinstitute.org/DMSI/dmst-wm) | Investigate stable patterns of relations through models and proofs. | [Explore](https://git.dmsinstitute.org/DMSI/dmst-wm) |
+| [Artificial intelligence](https://github.com/dms-institute/geometric-cognition) | Test geometric approaches to reasoning on puzzles. | [Explore](https://github.com/dms-institute/geometric-cognition) |
+| [Optical swarm](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm) | Check the physical limits of networks of miniature optical sensors. | [Tasks](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm/) · [Results](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/results/optical-swarm/) |
+| [Self-assembling humanoid](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid) | Test mechanical and cost assumptions for a robot under $1,000. | [Tasks](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid/) · [Results](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/results/humanoid/) |
+<!-- programs:end -->
 
 <p>
   <img src="https://raw.githubusercontent.com/dms-institute/physide/main/public/static/designs/wren-4-studio-v01.webp" width="32%" alt="Render of the Wren 4 quadcopter design">
@@ -62,7 +80,7 @@ The shared idea is Dynamical Motif Systems Theory (DMST): things and laws are st
 
 ## Help out
 
-**[open-research](https://github.com/dms-institute/open-research)** splits DMSI's open problems into small tasks with a clear check for each: gravity, consciousness, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
+**[open-research](https://github.com/dms-institute/open-research)** splits DMSI's open problems into small tasks with a clear check for each, including aging, gravity, consciousness, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
 
 ```
 Read https://raw.githubusercontent.com/dms-institute/open-research/main/agent.txt and follow it.
