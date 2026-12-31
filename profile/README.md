@@ -11,6 +11,7 @@ DMSI is an independent, open-source research institute. Our long-term goals incl
 | [Consciousness](https://dmsinstitute.org/research/consciousness/) | Compare theories against a common set of reported experiences. | [Explore](https://dmsinstitute.org/research/consciousness/) |
 | [Neural correlates of consciousness](https://dmsinstitute.org/research/ncc/) | Test which changes in neural activity predict changes in experience. | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/ncc/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/ncc/) |
 | [Qualia](https://dmsinstitute.org/research/ncc/qualia/) | Study synesthesia, dreams and meditation. | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/ncc/qualia/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/ncc/) |
+| [Cognitive enhancement](https://github.com/dms-institute/open-research/tree/main/projects/cognitive-enhancement) | Can people get much smarter, and by what route? | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/cognitive-enhancement/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/cognitive-enhancement/) |
 | [Mind uploading](https://dmsinstitute.org/research/mind-uploading/) | What would a gradual change of substrate have to preserve? | [Explore](https://dmsinstitute.org/research/mind-uploading/) |
 | [Mathematics](https://dmsinstitute.org/research/math/) | Study effective dynamics and tackle open proof goals. | [Explore](https://dmsinstitute.org/research/math/) |
 | [Emergent spacetime and gravity](https://dmsinstitute.org/research/emergent-spacetime/) | Can a discrete causal structure recover gravitational physics? | [Tasks](https://github.com/dms-institute/open-research/tree/main/projects/emergent-spacetime/) · [Results](https://github.com/dms-institute/open-research/tree/main/results/emergent-spacetime/) |
@@ -82,14 +83,14 @@ The shared idea is Dynamical Motif Systems Theory (DMST): things and laws are st
 
 ## Help out
 
-**[open-research](https://github.com/dms-institute/open-research)** splits DMSI's open problems into small tasks with a clear check for each, including aging, AI safety, gravity, consciousness, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
+**[open-research](https://github.com/dms-institute/open-research)** is the one place for ideas, tasks and results, so there are no issues to file. It splits DMSI's open problems into small tasks with a clear check for each, including aging, AI safety, gravity, consciousness, cognitive enhancement, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
 
 ```
 Read https://raw.githubusercontent.com/dms-institute/open-research/main/agent.txt and follow it.
 ```
 
-It suggests tasks, works on the one you pick, and asks you before anything becomes public.
+It suggests tasks, works on the one you pick, and asks you before anything becomes public. To suggest something new, [propose an idea or task](https://github.com/dms-institute/open-research/blob/main/CONTRIBUTING.md#proposing-an-idea-or-task).
 
-To work on a project's code, start with the `START_HERE.md` file in its repository. Code and issues for most projects live on [DMSI Git](https://git.dmsinstitute.org/DMSI), and most repositories here are synced copies. Each repository lists its own license.
+To work on a project's code, start with the `START_HERE.md` file in its repository. Code for most projects lives on [DMSI Git](https://git.dmsinstitute.org/DMSI), and most repositories here are synced copies. Each repository lists its own license.
 
 [Website](https://dmsinstitute.org) · [How the projects connect](https://dmsinstitute.org/program/) · contact@dmsinstitute.org
