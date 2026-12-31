@@ -1,72 +1,75 @@
-# Dynamical Motif Systems Institute
+# Dynamical Motif Systems Institute (DMSI)
 
-A small independent research institute working on Dynamical Motif Systems Theory (DMST), geometric cognition, formal world models, and deterministic physical engineering tools. All public work here is open and machine-checked where applicable.
+DMSI is a small, independent, open-source research institute. The long-term goal is **mind uploading**: gradually moving a person's mind from their brain onto other hardware. That needs a theory of what minds are, AI that can help with the science, and machines to do the physical work, so DMSI works on all three.
 
-The long-term goal is mind uploading. These projects build the theory, tools and hardware it would need.
+<p>
+  <img src="https://raw.githubusercontent.com/dms-institute/physide/main/public/static/designs/wren-4-studio-v01.webp" width="32%" alt="Render of the Wren 4 quadcopter design">
+  <img src="https://raw.githubusercontent.com/dms-institute/physide/main/public/static/designs/humanoid-hardware-v01.webp" width="32%" alt="Render of a humanoid robot design">
+  <img src="https://raw.githubusercontent.com/dms-institute/physide/main/public/static/designs/dog-with-arm-hardware-v01.webp" width="32%" alt="Render of a wheeled four-legged robot with an arm">
+</p>
 
-## Start here
+*Renders of three of the open robot designs. They are checked in software and haven't been physically tested yet.*
 
-New to DMSI? Welcome. Pick a repository by interest, then open its `START_HERE.md` for setup, good first tasks and how to send a pull request.
+## If you only look at five things
 
-- **Hardware, CAD and robotics:** [franklin](https://git.dmsinstitute.org/DMSI/franklin) (engineering platform and verifiers), [physide](https://git.dmsinstitute.org/DMSI/physide) (website, Drones configurator, open Small Drone hardware), [hardware-control](https://git.dmsinstitute.org/DMSI/hardware-control) (device inputs and outputs with a safety layer), [franklin-classical](https://git.dmsinstitute.org/DMSI/franklin-classical) (work-in-progress drones, arms and robots), [franklin-nano](https://git.dmsinstitute.org/DMSI/franklin-nano) (nanoscale design and simulation), [computer-architectures](https://git.dmsinstitute.org/DMSI/computer-architectures) (new computing designs).
-- **AI systems:** [inference-engine](https://git.dmsinstitute.org/DMSI/inference-engine) (fast local inference), [geometric-cognition](https://git.dmsinstitute.org/DMSI/geometric-cognition) (non-LLM ARC-AGI-2 solver), [cffm](https://git.dmsinstitute.org/DMSI/cffm) (flow-field reasoning over a world model), [ai-coder](https://git.dmsinstitute.org/DMSI/ai-coder) (coding agents in the browser), [dms-institute-ai](https://git.dmsinstitute.org/DMSI/dms-institute-ai) (DeepSeek Harness overlay).
-- **Theory and world models:** [world-model](https://git.dmsinstitute.org/DMSI/world-model) (WMFS, FEL, Lean backend), [dmst-wm](https://git.dmsinstitute.org/DMSI/dmst-wm) (DMST, RCD and physics), [tame-wm](https://git.dmsinstitute.org/DMSI/tame-wm) (TAME formalization), [geometric-cognition](https://git.dmsinstitute.org/DMSI/geometric-cognition) (theory of cognition).
-- **Open problems, no setup needed:** [open-research](https://git.dmsinstitute.org/DMSI/open-research) (small checkable research tasks).
-- **Web and tools:** [dmsinstitute.org](https://git.dmsinstitute.org/DMSI/dmsinstitute.org) (institute site), [planner](https://git.dmsinstitute.org/DMSI/planner) (projects, tasks, calendar), [dmsi-os](https://git.dmsinstitute.org/DMSI/dmsi-os) (USB bootstrapping on Omarchy), [learn](https://git.dmsinstitute.org/DMSI/learn) (narrated lessons from your own material).
+- **[Franklin](https://github.com/dms-institute/franklin)**: engineering software where an AI proposes a machine and fixed checks decide whether it fits, moves and can be built. [Browse the designs](https://physide.org/designs).
+- **[Inference Engine](https://github.com/dms-institute/inference-engine)**: runs AI models that don't fit in memory. In a laptop test with memory capped below the model's size, it ran 9–12× faster than llama.cpp with identical output.
+- **[Geometric Cognition](https://github.com/dms-institute/geometric-cognition)**: an AI with no language model and no pretraining. It solves 87 of the 1,000 public training puzzles in ARC-AGI-2, a reasoning benchmark, on an ordinary CPU.
+- **[FEL](https://dmsinstitute.org/fel/)**: English in which every word has one exact meaning, so a computer can check whether a conclusion follows from its assumptions.
+- **[Mind uploading roadmap](https://dmsinstitute.org/research/mind-uploading/)**: a five-stage plan with dates, tests and sources.
 
-Questions: ask David (DMSI) in an issue on [DMSI Git](https://git.dmsinstitute.org/DMSI).
+## All projects
 
-## Repositories
+### Understanding minds and physics
 
-### Theory and world models
-- **[world-model](https://github.com/dms-institute/world-model)**: WMFS (World Model Format Specification), FEL (Formal English Language), Lean 4 proof backend, GWM, and `OpenScience_WM`.
-- **[dmst-wm](https://github.com/dms-institute/dmst-wm)**: math and physics world models (`DMST_WM`, `Physics_WM`), the Relational Causal Density (RCD) specification, the RCD v0.1 and v0.2 causal-set gravity papers, and simulation scripts.
-- **[tame-wm](https://github.com/dms-institute/tame-wm)**: a differential-geometric formalization of Michael Levin's TAME framework in WMFS, with goal-dynamics proofs and four preregistered tests on Levin-lab data.
+The shared idea is Dynamical Motif Systems Theory (DMST): things and laws are stable patterns ("motifs") in relations. It's a proposal, and these projects test it.
 
-### DMSI AI
-- **[geometric-cognition](https://github.com/dms-institute/geometric-cognition)**: a theory of cognition as flow through a problem space with its own geometry, and an AI that implements it. No LLM is involved: a Poincaré-disk, flow-field solver for ARC-AGI-2 that runs on CPU.
-- **[cffm](https://github.com/dms-institute/cffm)**: Cognitive Flow Field Model. Tests reasoning as FEL-constrained flow over a world model, with no language model involved. Negative results are included.
-- **[inference-engine](https://github.com/dms-institute/inference-engine)**: a fast local inference engine for DMSI's AIs and open models. Model data streams through four tiers (HDD → SSD → RAM → VRAM), so models larger than a machine's VRAM can run on ordinary hardware.
-- **[dms-institute-ai](https://github.com/dms-institute/dms-institute-ai)**: DeepSeek Harness plugin and profile overlay for FEL, FEEL, Franklin MCP, and Planner.
-- **[ai-coder](https://github.com/dms-institute/ai-coder)**: run Claude Code and Codex on your own machine and use them from a browser. Based on T3 Code.
+| Project | What it is |
+| --- | --- |
+| [dmst-wm](https://github.com/dms-institute/dmst-wm) | The theory itself, with papers, simulations and computer-checked proofs. It covers how space and gravity could emerge from cause and effect, and 100 facts about consciousness that any theory of it has to explain. |
+| [tame-wm](https://github.com/dms-institute/tame-wm) | A mathematical version of biologist Michael Levin's TAME framework, which asks how cells and tissues pursue goals. Includes four tests whose predictions were written down in advance. |
+| [world-model](https://github.com/dms-institute/world-model) | The tools for writing knowledge so a machine can check it: FEL (Formal English Language), and a file format that links every claim to its evidence and assumptions. Uses the Lean 4 proof checker. |
 
-### Engineering
-- **[franklin](https://github.com/dms-institute/franklin)**: deterministic, agent-native physical engineering platform (PhysIDE), with Drones, Print, and Auto modules, a Model Discovery Engine, and a relational motif learner.
-- **[physide](https://github.com/dms-institute/physide)**: self-hostable PhysIDE website, Hardware Repository catalog, Drones configurator, and open Small Drone hardware.
-- **[franklin-classical](https://github.com/dms-institute/franklin-classical)**: work-in-progress open hardware designs (drones, arms, legged and wheeled robots, care aids) with a catalog you can host yourself. None is physically validated yet.
-- **[franklin-nano](https://github.com/dms-institute/franklin-nano)**: nanotechnology design and simulation tools for engineers and AI agents: layouts, geometry checks, thin films and materials.
-- **[hardware-control](https://github.com/dms-institute/hardware-control)**: devices as inputs and outputs, with a safety layer that has the last word.
-- **[computer-architectures](https://git.dmsinstitute.org/DMSI/computer-architectures)**: designs and benchmarks for new digital, physical, nanoscale and biological computing. On DMSI Git only.
+### Building AI
 
-### Sites and tools
-- **[DMSI OS](https://github.com/dms-institute/dmsi-os)**: an Omarchy-based developer preview for USB bootstrapping and node provisioning. [v0.1 release](https://git.dmsinstitute.org/DMSI/dmsi-os/releases/tag/v0.1).
-- **[dmsinstitute.org](https://github.com/dms-institute/dmsinstitute.org)**: institute website, Open Research, FEL Precision Dictionary, and in-browser Model Discovery demo.
-- **[planner](https://github.com/dms-institute/planner)**: a local-first workspace for projects, tasks, calendar, and notes.
-- **[learn](https://git.dmsinstitute.org/DMSI/learn)**: turns your own material into a narrated educational video. On DMSI Git only.
-- **[open-research](https://github.com/dms-institute/open-research)**: small, checkable research tasks for people and AI agents.
+| Project | What it is |
+| --- | --- |
+| [geometric-cognition](https://github.com/dms-institute/geometric-cognition) | A theory of thinking as movement through a space of problems, and the puzzle-solving AI built from it. |
+| [cffm](https://github.com/dms-institute/cffm) | Experiments in reasoning with waves over a network of concepts, instead of predicting the next word. The latest version solved 52 of 80 test puzzles; standard shortest-path search solved 50. Earlier versions lost to simpler methods, and those results are published too. |
+| [inference-engine](https://github.com/dms-institute/inference-engine) | Runs large AI models on ordinary computers by streaming them from disk as needed. When a model already fits in memory, llama.cpp is still faster. |
+| [computer-architectures](https://git.dmsinstitute.org/DMSI/computer-architectures) | Early designs for new kinds of computers, including one that computes with water, and a plan for measuring the energy and time they need to solve problems. |
 
-## FEL and world models
+### Designing machines
 
-Start with the [FEL and WMFS reference implementation](https://github.com/dms-institute/world-model).
-It includes the FEL and WMFS command-line tools, the world-model specification,
-a Lean proof backend, and runnable examples.
-[Open Research](https://dmsinstitute.org/research/) uses these tools to turn
-OpenScience WM records into a searchable Problem Desk, and features the
-[RCD v0.2 causal-set gravity paper](https://github.com/dms-institute/dmst-wm/blob/main/papers/rcd-v0.2.md).
-The [DMST and physics models](https://github.com/dms-institute/dmst-wm) and the
-[TAME model](https://github.com/dms-institute/tame-wm) use the same format. Try the
-[FEL Precision Dictionary](https://dmsinstitute.org/fel/) in the browser.
+| Project | What it is |
+| --- | --- |
+| [franklin](https://github.com/dms-institute/franklin) | The engineering platform: 3D design, parts lists, simulation and build checks, usable by people and AI agents. It can also discover equations from measured data. |
+| [physide](https://github.com/dms-institute/physide) | The [PhysIDE website](https://physide.org), where you can customize a drone in the browser, export parts for 3D printing, and download open hardware designs. |
+| [franklin-classical](https://github.com/dms-institute/franklin-classical) | Open design files for drones, robot arms, walking and wheeled robots, humanoids and care aids. |
+| [franklin-nano](https://github.com/dms-institute/franklin-nano) | Design and simulation tools for structures measured in billionths of a metre. |
+| [hardware-control](https://github.com/dms-institute/hardware-control) | One way for people or AI to control any device, with a safety layer that has the final say. Includes a simulated drone. |
 
-## Contributing
+### Everyday tools
 
-[DMSI Git](https://git.dmsinstitute.org/DMSI) is the main home for every repository, and
-issues and reviews happen there. Most repositories here are two-way mirrors of it.
-`open-research` also takes result issues on GitHub, and it and `hardware-control` are copied by hand. Collaborators can push to either side. Changes to `main`
-made on GitHub sync to DMSI Git after DMSI CI passes.
+| Project | What it is |
+| --- | --- |
+| [ai-coder](https://github.com/dms-institute/ai-coder) | Run coding agents such as Claude Code and Codex on your own machine and use them from a browser. A fork of T3 Code. |
+| [planner](https://github.com/dms-institute/planner) | Projects, tasks, calendar and notes in one app that AI agents can also use. |
+| [learn](https://git.dmsinstitute.org/DMSI/learn) | Turns your documents or slides into a narrated video lesson with captions and a quiz. |
+| [dms-institute-ai](https://github.com/dms-institute/dms-institute-ai) | An add-on that connects the DeepSeek Harness agent to FEL, Franklin and Planner. |
+| [dmsi-os](https://github.com/dms-institute/dmsi-os) | Scripts for a USB drive that sets up a Linux workstation with networking, backups and local AI. Developer preview. |
+| [dmsinstitute.org](https://github.com/dms-institute/dmsinstitute.org) | The institute's website. |
 
-## Licensing
+## Help out
 
-- AI Coder is licensed under **MIT**. Geometric Cognition and the Inference Engine are licensed under **Apache-2.0**. See each other repository for its code license.
-- See each repository’s data license and third-party notices for records and datasets.
+**[open-research](https://github.com/dms-institute/open-research)** splits DMSI's open problems into small tasks with a clear check for each: gravity, consciousness, a robot under $1,000 that can build a better version of itself, and more. If you use an AI coding agent, paste this into it:
 
-Website: [dmsinstitute.org](https://dmsinstitute.org) · Contact: `contact@dmsinstitute.org`
+```
+Read https://raw.githubusercontent.com/dms-institute/open-research/main/agent.txt and follow it.
+```
+
+It suggests tasks, works on the one you pick, and asks you before anything becomes public.
+
+To work on a project's code, start with the `START_HERE.md` file in its repository. Code and issues for most projects live on [DMSI Git](https://git.dmsinstitute.org/DMSI), and most repositories here are synced copies. Each repository lists its own license.
+
+[Website](https://dmsinstitute.org) · [How the projects connect](https://dmsinstitute.org/program/) · contact@dmsinstitute.org
